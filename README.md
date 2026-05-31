@@ -1,6 +1,9 @@
 ## Hello there
 
 it's a me, Flavio
+
+Bella per chi legge sto messaggio.
+Mannaggia ai GAYYYYY! 
 <!--
 **Tox24/Tox24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
